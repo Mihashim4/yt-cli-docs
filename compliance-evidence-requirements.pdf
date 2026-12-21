@@ -1,0 +1,102 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 2684 >>
+stream
+0.860 0.090 0.090 rg 0 780 612 12 re f
+BT /F2 9 Tf 0.480 0.100 0.100 rg 1 0 0 1 48 754 Tm (YOUTUBE API SERVICES) Tj ET
+BT /F2 21 Tf 0.080 0.120 0.180 rg 1 0 0 1 48 730 Tm (Project #1 - Evidence requirements) Tj ET
+0.860 0.880 0.910 RG 0.8 w 48 715 m 564 715 l S
+BT /F2 12 Tf 0.080 0.120 0.180 rg 1 0 0 1 48 692 Tm (CORE EVIDENCE - REQUIRED FOR EVERY PROJECT) Tj ET
+BT /F2 10.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 670 Tm (1. Privacy Policy screenshots - JPEG or PNG only) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 654 Tm (Capture the live Privacy Policy page. It must show the YouTube API Services disclosure, a) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 641 Tm (link to the Google Privacy Policy, the data accessed and how it is handled, plus retention,) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 628 Tm (deletion, and access-revocation instructions.) Tj ET
+BT /F2 10.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 603 Tm (2. Homepage screenshot - JPEG or PNG only) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 587 Tm (Capture the live homepage with YouTube branding or clear YouTube API Services identification) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 574 Tm (visible and the location of the Privacy Policy link clearly shown.) Tj ET
+BT /F2 10.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 549 Tm (3. Terms of Service documentation - JPEG, PNG, or PDF) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 533 Tm (Provide the Terms of Service page or document. It must include the agreement to the YouTube) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 520 Tm (Terms of Service and a working link to those terms.) Tj ET
+BT /F2 12 Tf 0.080 0.120 0.180 rg 1 0 0 1 48 495 Tm (BEFORE YOU CAPTURE) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 56 473 Tm (- Publish the pages at accessible URLs and confirm all policy links work.) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 56 456 Tm (- Use the same application name and matching URLs configured for the Google Cloud) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 72 443 Tm (project.) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 56 426 Tm (- Capture real pages; include the browser address bar when requested by the review form.) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 56 409 Tm (- Do not expose OAuth tokens, client secrets, passwords, or other credentials in) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 72 396 Tm (evidence.) Tj ET
+0.860 0.880 0.910 RG 0.8 w 48 60 m 564 60 l S
+BT /F1 8 Tf 0.420 0.460 0.520 rg 1 0 0 1 48 42 Tm (Checklist based on Project #1 requirements supplied by the applicant.) Tj ET
+BT /F1 8 Tf 0.420 0.460 0.520 rg 1 0 0 1 535 42 Tm (1 / 2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3280 >>
+stream
+0.860 0.090 0.090 rg 0 780 612 12 re f
+BT /F2 9 Tf 0.480 0.100 0.100 rg 1 0 0 1 48 754 Tm (YOUTUBE API SERVICES) Tj ET
+BT /F2 21 Tf 0.080 0.120 0.180 rg 1 0 0 1 48 730 Tm (Project #1 - Evidence requirements) Tj ET
+0.860 0.880 0.910 RG 0.8 w 48 715 m 564 715 l S
+BT /F2 12 Tf 0.080 0.120 0.180 rg 1 0 0 1 48 692 Tm (CONDITIONAL EVIDENCE - SUBMIT WHEN APPLICABLE) Tj ET
+BT /F2 10.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 670 Tm (A. OAuth flow \(when OAuth type = Yes\)) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 654 Tm (Screenshots of the actual Google consent screen, the scopes requested, and where/how a user) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 641 Tm (can revoke access.) Tj ET
+BT /F2 10.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 616 Tm (B. Video uploading and account management) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 600 Tm (Screenshot\(s\) of the real upload interface and relevant account-management features.) Tj ET
+BT /F2 10.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 575 Tm (C. Education/research, TV/console/hardware, web/mobile player use) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 559 Tm (Screenshots showing the actual player or embedded experience in the applicable product.) Tj ET
+BT /F2 10.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 534 Tm (D. Internal company tools and analytics/reporting) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 48 518 Tm (Screenshots of the real dashboard and relevant product features.) Tj ET
+BT /F2 12 Tf 0.080 0.120 0.180 rg 1 0 0 1 48 493 Tm (ADDITIONAL REQUIREMENT: VIDEO UPLOAD OR INTERNAL TOOL) Tj ET
+0.990 0.950 0.930 rg 48 377 516 82 re f
+BT /F1 9.5 Tf 0.340 0.180 0.160 rg 1 0 0 1 62 440 Tm (Static UI screenshots alone are not sufficient for Video Uploading or Internal Company) Tj ET
+BT /F1 9.5 Tf 0.340 0.180 0.160 rg 1 0 0 1 62 427 Tm (tools. Provide either \(a\) a complete, working upload script \(not a code snippet\), or \(b\) an) Tj ET
+BT /F1 9.5 Tf 0.340 0.180 0.160 rg 1 0 0 1 62 414 Tm (end-to-end screencast/recording showing the full upload flow through to the final video live) Tj ET
+BT /F1 9.5 Tf 0.340 0.180 0.160 rg 1 0 0 1 62 401 Tm (on YouTube.) Tj ET
+BT /F2 12 Tf 0.080 0.120 0.180 rg 1 0 0 1 48 355 Tm (FINAL REVIEW CHECK) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 56 333 Tm (- Core policy screenshots are images in the accepted formats.) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 56 316 Tm (- Terms evidence is an image or PDF.) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 56 299 Tm (- Conditional evidence matches the project use case and OAuth setting.) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 56 282 Tm (- Upload/internal-tool projects include the required working script or complete end-to-) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 72 269 Tm (end recording.) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 56 252 Tm (- Evidence demonstrates the real app and actual YouTube flow; no screenshots are) Tj ET
+BT /F1 9.5 Tf 0.120 0.160 0.220 rg 1 0 0 1 72 239 Tm (fabricated.) Tj ET
+0.860 0.880 0.910 RG 0.8 w 48 60 m 564 60 l S
+BT /F1 8 Tf 0.420 0.460 0.520 rg 1 0 0 1 48 42 Tm (This checklist summarizes evidence requirements; it does not guarantee approval.) Tj ET
+BT /F1 8 Tf 0.420 0.460 0.520 rg 1 0 0 1 535 42 Tm (2 / 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000003007 00000 n 
+0000003143 00000 n 
+0000006474 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6610
+%%EOF
